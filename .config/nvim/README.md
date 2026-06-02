@@ -33,14 +33,24 @@ Lazy reads `lua/plugins/init.lua`, which re-exports smaller plugin specs:
 - `plugins/telescope.lua`: `nvim-telescope/telescope.nvim` with `<leader>ff`, `<leader>fg`, `<leader>fb`, `<leader>fh`.
 - `plugins/treesitter.lua`: `nvim-treesitter` with `:TSUpdate` auto-run plus a startup install list for the languages you edit most; each `FileType` buffer starts Treesitter highlighting/indent when a parser is available.
 - `plugins/git.lua`: lazy-loads `vim-fugitive` on first use (`event = "VeryLazy"`).
+- `plugins/surround.lua`: adds `mini.surround` text actions: `sa` adds, `sd` deletes, and `sr` replaces surrounding characters.
 - `plugins/lsp.lua`: collects the infrastructure bits (`nvim-lspconfig`, `mason.nvim`, `mason-lspconfig.nvim`, `nvim-cmp` and companions). Mason installs binaries; `config.lsp` handles startup/attachment logic.
+- `plugins/markview.lua`: renders Markdown and LaTeX inside Neovim on demand. It starts with the source visible for editing; `<leader>mt` toggles the rendered view, `<leader>mh` toggles hybrid editing, and `<leader>ms` opens or closes a split preview.
 
 `lazy-lock.json` pins plugin commit hashes so reinstalls stay reproducible.
+
+To install configured plugins and verify plugin startup in headless mode, run:
+
+```sh
+nvim --headless "+Lazy! sync" +qa
+```
 
 ## Tips & Reminders
 
 - Leader key is **Space**. Examples: `<leader>e` shows line diagnostics via `vim.diagnostic.open_float`; `<leader>rn` renames; `<leader>ff` starts Telescope file search.
+- In Markdown files, use `<leader>mt` for rendered preview, `<leader>mh` for hybrid mode, and `<leader>ms` for side-by-side preview.
 - Use `<C-o>` / `<C-i>` to move backward/forward in the jump list after `gD`, `gd`, etc.
+- Surround text with `saiw"` (wrap a word in quotes), remove with `sd"`, or replace with `sr")`.
 - To inspect LSP mappings or see where something was last defined, `:verbose nmap <lhs>` prints the source file/line.
 - `:Mason` shows which language servers and tools are installed; `:LspInfo` confirms which clients are attached to the current buffer.
 

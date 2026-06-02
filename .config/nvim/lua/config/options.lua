@@ -1,5 +1,6 @@
 local opt = vim.opt
 
+opt.exrc = true             -- auto-source .nvim.lua in project root
 opt.cursorline = true       -- highlihgts the current line (and number)
 opt.expandtab = true        -- use spaces, not tabs
 opt.fillchars = {

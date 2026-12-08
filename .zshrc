@@ -87,7 +87,7 @@ export HOMEBREW_AUTO_UPDATE_SECS=604800
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-export GPG_TTY=$(tty)
+export GPG_TTY=$TTY   # not $(tty): p10k instant prompt redirects stdin, so tty prints "not a tty"
 export TICKETS_DIR="$HOME/.tickets"
 
 # pnpm

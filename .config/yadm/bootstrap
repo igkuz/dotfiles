@@ -64,8 +64,8 @@ log "Pointing iTerm2 at ~/.config/iterm2"
 bash "$XDG_CONFIG_HOME/iterm2/defaults" || warn "iTerm2 defaults failed"
 
 # --- yadm: don't check out repo-only files into $HOME ---------------------
-log "Hiding repo-only files (LICENSE, README.md) from \$HOME"
-yadm sparse-checkout set --no-cone '/*' '!/LICENSE' '!/README.md' || warn "sparse-checkout failed"
+log "Hiding repo-only files (LICENSE, README.md, AGENTS.md, CLAUDE.md) from \$HOME"
+yadm sparse-checkout set --no-cone '/*' '!/LICENSE' '!/README.md' '!/AGENTS.md' '!/CLAUDE.md' || warn "sparse-checkout failed"
 
 # --------------------------------------------------------------------------
 if ((${#WARNINGS[@]})); then

@@ -1,5 +1,5 @@
 # Common packages for every machine. Only things installed on purpose, no dependencies.
-# Machine-specific extras: ~/Brewfile.extra (yadm alternate: ##default = personal Mac, ##class.Work = mc2)
+# Machine-specific extras: ~/Brewfile.extra (yadm alternate: ##default = personal machines, ##class.Work = work machines)
 
 tap "atlassian/acli"
 tap "common-fate/granted"

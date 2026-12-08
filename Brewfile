@@ -75,7 +75,6 @@ cask "obs"
 cask "obsidian"
 cask "openvpn-connect"
 cask "piezo"
-cask "quicklook-json"
 cask "rex-app"
 cask "shottr"
 cask "slack"
@@ -88,7 +87,6 @@ cask "yandextelemost"
 cask "zed"
 cask "zoom"
 
-mas "Outline", id: 1356178125
 mas "iMovie", id: 408981434
 mas "Keynote", id: 409183694
 mas "Numbers", id: 409203825

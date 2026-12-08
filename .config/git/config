@@ -47,5 +47,3 @@
 	excludesfile = ~/.gitignore
 [github]
 	user = igkuz
-[http]
-	sslVerify = false

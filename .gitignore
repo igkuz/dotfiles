@@ -2,3 +2,5 @@
 memory/*.md
 *.log
 .nvim.lua
+
+**/.claude/.cc-writes/

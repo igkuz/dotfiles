@@ -4,3 +4,7 @@ memory/*.md
 .nvim.lua
 
 **/.claude/.cc-writes/
+
+# Plaintext files that are stored encrypted (see .config/yadm/encrypt)
+.aliases.work
+.config/git/identity

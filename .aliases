@@ -19,9 +19,10 @@ alias ccc='CLAUDE_CONFIG_DIR=~/.claude-course claude'
 
 
 # Fuzzy-jump into an experiment: xp [query]
+XP_DIRS=(~/apps/personal/experiments)   # .aliases.work can append more
 xp() {
   local dir
-  dir=$(fd --type d --max-depth 1 . ~/apps/personal/experiments \
+  dir=$(fd --type d --max-depth 1 . "${XP_DIRS[@]}" \
         | fzf --query="$*" --select-1) && cd "$dir"
 }
 
@@ -31,3 +32,6 @@ alias yt-dl='docker run \
                   -e PUID=$(id -u) \
                   -v "$(pwd)":/workdir:rw \
                   mikenye/youtube-dl'
+
+# Work-only aliases (encrypted in the yadm archive)
+[[ -f ~/.aliases.work ]] && source ~/.aliases.work

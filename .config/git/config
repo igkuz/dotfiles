@@ -39,9 +39,9 @@
   gpgSign = true
 [gpg]
   program = gpg
-[user]
-	name = Igor Kuznetsov
-	signingkey = 9CFDFFE3D08D3F5412644D3013C3AA2FC36488A4
+[include]
+	# name, email, signingkey; encrypted via yadm (see ~/.config/yadm/encrypt)
+	path = identity
 [core]
 	editor = nvim
 [github]

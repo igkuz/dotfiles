@@ -1,1 +1,3 @@
 .ssh/config
+.aliases.work
+.config/git/identity

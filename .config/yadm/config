@@ -1,2 +1,4 @@
 [core]
 	sparseCheckout = true
+[yadm]
+	gpg-recipient = 9CFDFFE3D08D3F5412644D3013C3AA2FC36488A4

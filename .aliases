@@ -1,0 +1,33 @@
+alias ll='ls -lh'
+alias la='ls -la'
+
+# Git
+alias gg='git grep -Hn'
+alias g='git'
+
+alias be='bundle exec'
+alias bi='brew install'
+alias dns_clean='sudo killall -HUP mDNSResponder'
+alias nv='NVIM_TUI_ENABLE_TRUE_COLOR=1 nvim'
+alias nvc='NVIM_TUI_ENABLE_TRUE_COLOR=1 nvim ~/.nvimrc'
+alias zshc='NVIM_TUI_ENABLE_TRUE_COLOR=1 nvim ~/.zshrc'
+alias sshcnf='NVIM_TUI_ENABLE_TRUE_COLOR=1 nvim ~/.ssh/config'
+alias passgen='openssl rand -base64 12'
+
+alias dce='docker compose'
+alias ccc='CLAUDE_CONFIG_DIR=~/.claude-course claude'
+
+
+# Fuzzy-jump into an experiment: xp [query]
+xp() {
+  local dir
+  dir=$(fd --type d --max-depth 1 . ~/apps/personal/experiments \
+        | fzf --query="$*" --select-1) && cd "$dir"
+}
+
+alias yt-dl='docker run \
+                  --rm -i \
+                  -e PGID=$(id -g) \
+                  -e PUID=$(id -u) \
+                  -v "$(pwd)":/workdir:rw \
+                  mikenye/youtube-dl'

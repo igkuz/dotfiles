@@ -44,6 +44,11 @@
 	signingkey = 9CFDFFE3D08D3F5412644D3013C3AA2FC36488A4
 [core]
 	editor = nvim
-	excludesfile = ~/.gitignore
 [github]
 	user = igkuz
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential

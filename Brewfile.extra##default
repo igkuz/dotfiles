@@ -1,0 +1,45 @@
+# Extras for the personal Mac (no yadm class set)
+
+tap "teamookla/speedtest"
+tap "wedow/tools"
+
+brew "datasette"
+brew "hugo"
+brew "incus"
+brew "nmap"
+brew "rclone"
+brew "teamookla/speedtest/speedtest"
+brew "unbound"
+brew "wedow/tools/ticket"
+
+cask "amneziavpn"
+cask "android-file-transfer"
+cask "anki"
+cask "audacity"
+cask "balenaetcher"
+cask "block-goose"
+cask "calibre"
+cask "capcut"
+cask "chromium-gost"
+cask "discord"
+cask "gimp"
+cask "gramps"
+cask "ngrok"
+cask "ollama-app"
+cask "outline-manager"
+cask "qflipper"
+cask "raspberry-pi-imager"
+cask "starsector"
+cask "steam"
+cask "steamcmd"
+cask "tigervnc"
+cask "tor-browser"
+cask "transmission"
+cask "utm"
+cask "winbox"
+cask "yandex"
+cask "yandex-cloud-cli"
+
+mas "NetSpot", id: 514951692
+mas "WhatsApp", id: 310633997
+mas "WireGuard", id: 1451685025

@@ -1,126 +1,101 @@
-# Keep here just to make `brew bundle cleanup` work
-brew "mas"
-brew "yadm"
-brew "mackup"
+# Common packages for every machine. Only things installed on purpose, no dependencies.
+# Machine-specific extras: ~/Brewfile.extra (yadm alternate: ##default = personal Mac, ##class.Work = mc2)
 
-# GNU Core Utilities
-brew "coreutils"
-brew "binutils"
-# brew "findutils"
-brew "moreutils"
-brew "gnu-sed"
-brew "gnu-tar"
-brew "gnutls"
-brew "gnupg"
-brew "gzip"
-# brew "bash"
-# brew "lsof" 
+tap "atlassian/acli"
+tap "common-fate/granted"
+tap "dmtrkovalenko/fff"
 
-# Essential CLI tools
-brew "nvim"
-brew "wget"
-brew "openssl"
-brew "xz"
-brew "zlib"
-brew "git"
-brew "git-lfs"
-brew "tig"
-brew "jq"
-brew "fzf"
-brew "gh"
+brew "actionlint"
 brew "antidote"
-
-# Modern Unix tools
-brew "eza"
+brew "atlassian/acli/acli"
+brew "aws-sso-util"
+brew "awscli"
 brew "bat"
-brew "tealdeer"
-# brew "ripgrep"
-# brew "fd"
-
-# Development tools
-brew "mise"
-brew "scmpuff"
+brew "colima"
+brew "common-fate/granted/granted"
+brew "csvkit"
+brew "dmtrkovalenko/fff/fff-mcp"
 brew "docker"
 brew "docker-buildx"
 brew "docker-compose"
-brew "docker-compose-completion"
-brew "colima"
-brew "qemu"
-# brew "aider"
+brew "duckdb"
+brew "fd"
+brew "ffmpeg"
+brew "fzf"
+brew "gh"
+brew "gnupg"
+brew "helm"
+brew "hf"
+brew "iperf3"
+brew "jq"
+brew "kubernetes-cli"
+brew "lima-additional-guestagents"
+brew "luarocks"
+brew "mas"
+brew "mcp-toolbox"
+brew "mise"
+brew "mkcert"
+brew "mole"
+brew "neovim"
+brew "openjdk@21"
+brew "p7zip"
+brew "pandoc"
+brew "pinentry-mac"
+brew "poppler"
+brew "ripgrep"
+brew "sem-cli"
+brew "snyk-cli"
+brew "sqlite-utils"
+brew "tree-sitter-cli"
+brew "uv"
+brew "wget"
+brew "yadm"
+brew "yq"
+brew "zoxide"
 
-# System utilities
-brew "xdg-ninja"
-brew "pcsc-lite"
-
-# Job-specific applications
-brew "awscli"
-brew "granted"
-
-# Fonts
-cask "font-fira-code-nerd-font"
-
-# QuickLook plugins
-cask "quicklook-json"
-cask "qlmarkdown"
-cask "quicklook-csv"
-cask "qlimagesize"
-
-# Browsers
-cask "microsoft-edge"
-cask "firefox"
-
-# Essential applications
+cask "1password"
+cask "1password-cli"
+cask "alfred@5"
 cask "appcleaner"
-cask "1password@7"
-
-# Development applications
+cask "bb"
+cask "bruno"
+cask "chatgpt"
+cask "claude"
+cask "claude-code@latest"
+cask "codex"
+cask "dbeaver-community"
+cask "devutils"
+cask "firefox"
+cask "google-chrome"
+cask "grok-build-app"
 cask "iterm2"
+cask "obs"
+cask "obsidian"
+cask "openvpn-connect"
+cask "piezo"
+cask "quicklook-json"
+cask "rex-app"
+cask "shottr"
+cask "slack"
+cask "spotify"
+cask "telegram"
 cask "visual-studio-code"
+cask "vlc"
+cask "wireshark-app"
+cask "yandextelemost"
 cask "zed"
-cask "proxyman"
-
-# Productivity and UI enhancements
-# cask "sensiblesidebuttons" # this might be interesting
-# cask "raycast"
-# cask "quitter"
-cask "bartender"
-cask "cleanshot"
-
-# Communication tools
 cask "zoom"
 
-# Media applications
-cask "spotify"
-cask "vlc"
-
-# Security
-
-# Job-specific applications
-cask "openvpn-connect"
-cask "aws-vault"
-
-# Miscellaneous applications
-# cask "imazing"
-cask "transmission" # no in class.Work
-cask "qflipper" # no in class.Work
-# cask "logitech-g-hub"
-cask "calibre" # no in class.Work
-cask "outline-manager" # no in class.Work
-
-# Utility Apps from Mac App Store
-mas "The Unarchiver", id: 425424353
-
-# Productivity Suite from Mac App Store
+mas "Outline", id: 1356178125
+mas "GarageBand", id: 682658836
+mas "iMovie", id: 408981434
 mas "Keynote", id: 409183694
 mas "Numbers", id: 409203825
+mas "OneDrive", id: 823766827
 mas "Pages", id: 409201541
-
-# Communication and Social Media from Mac App Store
-mas "Telegram", id: 747648890
-mas "Slack", id: 803453959
-
-# Information and News from Mac App Store
-mas "Perplexity", id: 6714467650
-
-# Security and Privacy from Mac App Store
-mas "Outline", id: 1356178125
+mas "PDFgear", id: 6469021132
+mas "Simple Web Server", id: 1625925255
+mas "SSTP Connect", id: 1543667909
+mas "TestFlight", id: 899247664
+mas "Things 3", id: 904280696
+mas "Xcode", id: 497799835

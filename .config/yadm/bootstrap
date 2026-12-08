@@ -34,6 +34,7 @@ fi
 # --- Encrypted files (~/.ssh/config) --------------------------------------
 log "Decrypting yadm archive"
 mkdir -p "$HOME/.ssh" && chmod 700 "$HOME/.ssh"
+export GPG_TTY="$(tty)"   # lets terminal pinentry (pinentry-curses) prompt here
 if gpg --list-secret-keys "$(yadm config yadm.gpg-recipient)" >/dev/null 2>&1; then
   yadm decrypt || warn "yadm decrypt failed"
 else

@@ -1,0 +1,9 @@
+{
+  "trustedformulae": [
+    "atlassian/acli/acli",
+    "common-fate/granted/granted",
+    "dmtrkovalenko/fff/fff-mcp",
+    "teamookla/speedtest/speedtest",
+    "wedow/tools/ticket"
+  ]
+}

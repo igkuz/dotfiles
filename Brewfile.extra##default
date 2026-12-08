@@ -20,7 +20,6 @@ cask "balenaetcher"
 cask "block-goose"
 cask "calibre"
 cask "capcut"
-cask "chromium-gost"
 cask "discord"
 cask "gimp"
 cask "gramps"
@@ -29,7 +28,6 @@ cask "ollama-app"
 cask "outline-manager"
 cask "qflipper"
 cask "raspberry-pi-imager"
-cask "starsector"
 cask "steam"
 cask "steamcmd"
 cask "tigervnc"
@@ -43,3 +41,5 @@ cask "yandex-cloud-cli"
 mas "NetSpot", id: 514951692
 mas "WhatsApp", id: 310633997
 mas "WireGuard", id: 1451685025
+
+cask "microsoft-auto-update"

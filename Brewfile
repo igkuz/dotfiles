@@ -18,6 +18,7 @@ brew "dmtrkovalenko/fff/fff-mcp"
 brew "docker"
 brew "docker-buildx"
 brew "docker-compose"
+brew "docutils"
 brew "duckdb"
 brew "fd"
 brew "ffmpeg"
@@ -46,6 +47,7 @@ brew "ripgrep"
 brew "sem-cli"
 brew "snyk-cli"
 brew "sqlite-utils"
+brew "telnet"
 brew "tree-sitter-cli"
 brew "uv"
 brew "wget"
@@ -87,7 +89,6 @@ cask "zed"
 cask "zoom"
 
 mas "Outline", id: 1356178125
-mas "GarageBand", id: 682658836
 mas "iMovie", id: 408981434
 mas "Keynote", id: 409183694
 mas "Numbers", id: 409203825
@@ -97,5 +98,4 @@ mas "PDFgear", id: 6469021132
 mas "Simple Web Server", id: 1625925255
 mas "SSTP Connect", id: 1543667909
 mas "TestFlight", id: 899247664
-mas "Things 3", id: 904280696
 mas "Xcode", id: 497799835

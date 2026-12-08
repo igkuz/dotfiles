@@ -40,15 +40,17 @@ fi
 # Antidote static plugin loading
 zsh_plugins="${ZDOTDIR:-$HOME}/.zsh_plugins"
 
-if type brew &>/dev/null; then
-  fpath=("$(brew --prefix)/opt/antidote/share/antidote/functions" $fpath)
+# Full path, not `brew --prefix`: brew is only on PATH in login shells (.zprofile)
+if [[ -d /opt/homebrew/opt/antidote ]]; then
+  fpath=("/opt/homebrew/opt/antidote/share/antidote/functions" $fpath)
 else
   fpath=("${ZDOTDIR:-$HOME}/.antidote/functions" $fpath)
 fi
 
 autoload -Uz antidote
 
-if [[ ! "${zsh_plugins}.zsh" -nt "${zsh_plugins}.txt" ]]; then
+# Rebuild when the plugin list changed, or when an earlier failed run left an empty file
+if [[ ! -s "${zsh_plugins}.zsh" || ! "${zsh_plugins}.zsh" -nt "${zsh_plugins}.txt" ]]; then
   antidote bundle < "${zsh_plugins}.txt" >| "${zsh_plugins}.zsh"
 fi
 

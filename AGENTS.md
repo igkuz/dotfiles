@@ -13,6 +13,8 @@ The live copy is `$HOME`, tracked by yadm. You work in this clone, a separate co
 
 In `$HOME`, `yadm pull` and read-only commands (`yadm status`, `yadm diff`, `yadm log`) are yours; every change to a file reaches `$HOME` through a commit and that pull. Steps that need a passphrase or sudo, such as `yadm encrypt` or running the bootstrap, go to the user as commands to run.
 
+Exception: a file a tool writes in `$HOME` is committed there with yadm, not in this clone. So far that is only `.config/nvim/lazy-lock.json`, rewritten by `nvim --headless "+Lazy! update" +qa`. Commit it with `yadm add` and `yadm commit`, ask before `yadm push`, then `git pull` here.
+
 ## Public repository
 
 The repository is public on GitHub, so private information never goes into a committed file: email addresses, work project or company names, hostnames, IP addresses, keys.

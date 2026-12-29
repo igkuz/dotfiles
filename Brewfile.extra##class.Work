@@ -1,1 +1,3 @@
 # Extras for work machines (yadm class Work)
+
+brew "ffmpeg-full"  # keg-only: zscale and subtitles filters, in /opt/homebrew/opt/ffmpeg-full/bin
